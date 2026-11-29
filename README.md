@@ -1,0 +1,2 @@
+# akiyamakagami-images
+images
